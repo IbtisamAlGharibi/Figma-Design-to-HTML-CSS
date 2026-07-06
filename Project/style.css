@@ -53,12 +53,14 @@ img{
     background:black;
     color:white;
     border:none;
-    padding:10px 18px;
+    padding:14px 30px;
+    border-radius:6px;
     cursor:pointer;
+    font-size:18px;
 }
 
 .secondary{
-    background:#ddd;
+    background:#efefef;
     color:black;
 }
 
@@ -154,17 +156,73 @@ section{
     object-fit:cover;
 }
 
+/* CTA Section */
 .buttons{
+  border:2px solid black;
+    padding:50px;
+    margin:40px 0;
     display:flex;
-    flex-direction:column;
-    gap:20px;
+    justify-content:space-between;
+    align-items:center;
+    background:rgb(245, 244, 244);
+}
+
+.buttons h2{
+    font-size:48px;
+    font-weight:bold;
+    margin:0;
+}
+.buttons .btn{
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin-left:15px;
+}
+
+.buttons .btn:first-of-type{
+    background:black;
+    color:white;
+}
+
+.buttons .secondary{
+    background:#efefef;
+    color:black;
 }
 
 .footer{
-    background:var(--primary);
-    color:white;
-    text-align:center;
-    padding:20px;
+    background:white;
+    color:black;
+    padding:50px 8%;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+.footer-column{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.footer-column a{
+    text-decoration:none;
+    color:black;
+}
+
+.social-icons{
+    display:flex;
+    gap:15px;
+    margin-top:40px;
+}
+
+.social-icons img{
+    width:20px;
+    height:20px;
 }
 
 /* Tablet */
@@ -186,6 +244,17 @@ section{
 
 .review-container{
     flex-direction:column;
+}
+
+.buttons{
+    flex-direction:column;
+    gap:20px;
+    text-align:center;
+}
+
+.footer-container{
+    flex-wrap:wrap;
+    gap:30px;
 }
 
 }
@@ -218,6 +287,19 @@ section{
 
 section{
     padding:30px 20px;
+}
+
+.buttons{
+    padding:30px 20px;
+}
+
+.buttons h2{
+    font-size:30px;
+}
+
+.footer-container{
+    flex-direction:column;
+    gap:25px;
 }
 
 }
